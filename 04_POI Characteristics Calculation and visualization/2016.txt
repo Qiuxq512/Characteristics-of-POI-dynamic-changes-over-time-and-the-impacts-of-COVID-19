@@ -1,0 +1,12 @@
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/酒店服务_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/体育休闲_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/生活服务_road_filtered.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/政府与社团_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/购物服务_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/风景名胜_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/公司企业_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/住宅_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/餐饮服务_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/金融保险_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/科教文卫_road_filtered_no_duplicates.csv
+data/latestdata/2016-2025常州市POI数据2025-09-21/output_road_new_2016/医疗保健_road_filtered_no_duplicates.csv
